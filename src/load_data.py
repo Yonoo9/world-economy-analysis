@@ -14,7 +14,7 @@ def load_data(path=SOURCE):
                 "country": record["country"],
                 "year": int(record["year"]),
                 "continent": record["continent"],
-                "pop": int(record["pop"]),
+                "pop": int(float(record["pop"])),
                 "lifeExp": float(record["lifeExp"]),
                 "gdpPercap": float(record["gdpPercap"]),
             })
